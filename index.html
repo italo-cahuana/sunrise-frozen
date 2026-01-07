@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunrise Frozen Drinks | Alquiler de Máquinas de Granizados</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-blur">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo.jpeg" alt="Sunrise Frozen Drinks Logo" height="60">
+                <span class="ms-2 d-none d-sm-inline brand-text">SUNRISE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#productos">Máquinas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Clientes Felices</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-primary btn-sunrise glow-effect" onclick="contactGeneral()">
+                            <i class="bi bi-whatsapp"></i> Cotizar Evento
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section d-flex align-items-center m-2">
+        <div class="overlay"></div>
+        <div class="container position-relative text-center text-white z-2">
+            <h1 class="display-3 fw-bold mb-4 animate-up">EL SABOR DEL AMANECER<br><span class="text-gradient">EN TU EVENTO</span></h1>
+            <p class="lead mb-5 animate-up delay-1">Especialistas en alquiler de máquinas de granizados para eventos inolvidables y negocios rentables. Refresca, sorprende y vende más.</p>
+            <div class="d-flex justify-content-center gap-3 animate-up delay-2">
+                <a href="#productos" class="btn btn-outline-light btn-lg rounded-pill px-5">Ver Máquinas</a>
+                <button onclick="contactGeneral()" class="btn btn-sunrise btn-lg rounded-pill px-5 fw-bold">Reservar Ahora</button>
+            </div>
+        </div>
+        </header>
+
+    <section id="productos" class="py-5 bg-dark-blue">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-uppercase text-info ls-2">Tecnología y Sabor</h6>
+                <h2 class="display-5 fw-bold text-white">Nuestras Máquinas</h2>
+                <p class="text-muted">Equipos de alta capacidad, estética impecable y congelación rápida.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card bg-glass border-0">
+                        <div class="img-placeholder d-flex align-items-center justify-content-center bg-secondary text-white" style="height: 250px;">
+                            <span class="fs-5">FOTO MÁQUINA 1 TANQUE</span> 
+                            </div>
+                        <div class="card-body text-white">
+                            <h3 class="h4 card-title">Sunrise Single</h3>
+                            <p class="card-text text-light-gray">Ideal para fiestas pequeñas o degustaciones. Un solo sabor intenso y refrescante. Capacidad: 12 Litros.</p>
+                            <ul class="list-unstyled text-info mb-4">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Compacta y Silenciosa</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Congelación en 30 min</li>
+                            </ul>
+                            <button class="btn btn-outline-info w-100 stretched-link" onclick="contactProduct('Máquina de 1 Tanque')">Alquilar esta Máquina</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card bg-glass border-gradient">
+                        <div class="badge bg-warning text-dark position-absolute top-0 end-0 m-3">Más Popular</div>
+                        <div class="img-placeholder d-flex align-items-center justify-content-center bg-secondary text-white" style="height: 250px;">
+                            <span class="fs-5">FOTO MÁQUINA 2 TANQUES</span>
+                        </div>
+                        <div class="card-body text-white">
+                            <h3 class="h4 card-title">Sunrise Duo Pro</h3>
+                            <p class="card-text text-light-gray">La favorita para bodas y eventos corporativos. Ofrece dos opciones de sabores simultáneos.</p>
+                            <ul class="list-unstyled text-info mb-4">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Doble Diversión</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Luces LED Integradas</li>
+                            </ul>
+                            <button class="btn btn-sunrise w-100 stretched-link" onclick="contactProduct('Máquina de 2 Tanques')">Alquilar esta Máquina</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card bg-glass border-0">
+                        <div class="img-placeholder d-flex align-items-center justify-content-center bg-secondary text-white" style="height: 250px;">
+                            <span class="fs-5">FOTO MÁQUINA 3 TANQUES</span>
+                        </div>
+                        <div class="card-body text-white">
+                            <h3 class="h4 card-title">Sunrise Trinity</h3>
+                            <p class="card-text text-light-gray">Máxima capacidad para grandes festivales o ferias. Tres sabores para complacer a todos.</p>
+                            <ul class="list-unstyled text-info mb-4">
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Alto Rendimiento</li>
+                                <li><i class="bi bi-check-circle-fill me-2"></i>Modo Noche</li>
+                            </ul>
+                            <button class="btn btn-outline-info w-100 stretched-link" onclick="contactProduct('Máquina de 3 Tanques')">Alquilar esta Máquina</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-5 bg-gradient-dark">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="img-placeholder rounded-4 shadow-lg d-flex align-items-center justify-content-center bg-secondary text-white" style="height: 400px; width: 100%;">
+                        <span>IMAGEN DE COCTELERÍA GRANIZADA</span>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5 text-white">
+                    <h2 class="display-6 fw-bold mb-4">Más que máquinas, <br><span class="text-gradient">creamos experiencias</span></h2>
+                    
+                    <div class="d-flex mb-4">
+                        <div class="icon-box me-3">
+                            <i class="bi bi-cup-straw fs-2 text-warning"></i>
+                        </div>
+                        <div>
+                            <h4 class="h5">Coctelería Frozen</h4>
+                            <p class="text-light-gray">Desde Margaritas clásicas hasta creaciones de autor sin alcohol. Suministramos las mezclas listas.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="icon-box me-3">
+                            <i class="bi bi-person-badge fs-2 text-warning"></i>
+                        </div>
+                        <div>
+                            <h4 class="h5">Personal Experto (Sunrise Staff)</h4>
+                            <p class="text-light-gray">¿No quieres preocuparte por servir? Contrata a nuestros operadores uniformados para atender a tus invitados.</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex">
+                        <div class="icon-box me-3">
+                            <i class="bi bi-shop fs-2 text-warning"></i>
+                        </div>
+                        <div>
+                            <h4 class="h5">Soluciones B2B</h4>
+                            <p class="text-light-gray">Alquiler mensual para restaurantes y bares. Aumenta tu ticket promedio con bebidas frozen.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-outline-light mt-4" onclick="contactService('Servicios de Coctelería y Staff')">Consultar Servicios</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-5 bg-dark-blue position-relative">
+        <div class="container py-5 text-center">
+            <h2 class="fw-bold text-white mb-5">Momentos Sunrise</h2>
+            
+            <div id="carouselGallery" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner rounded-4 shadow-lg">
+                    <div class="carousel-item active">
+                        <div class="d-flex align-items-center justify-content-center bg-secondary text-white" style="height: 500px;">
+                            <h3>FOTO: GENTE DISFRUTANDO EN UNA BODA</h3>
+                        </div>
+                        <div class="carousel-caption d-none d-md-block bg-blur-caption p-3 rounded">
+                            <h5>Boda Campestre</h5>
+                            <p>"Los granizados de maracuyá fueron el éxito de la noche."</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex align-items-center justify-content-center bg-secondary text-white" style="height: 500px;">
+                            <h3>FOTO: EVENTO CORPORATIVO</h3>
+                        </div>
+                        <div class="carousel-caption d-none d-md-block bg-blur-caption p-3 rounded">
+                            <h5>Lanzamiento de Marca</h5>
+                            <p>"Sofisticado y delicioso. La máquina con luces LED se veía increíble."</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselGallery" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselGallery" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-5 border-top border-secondary">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="fw-bold text-gradient mb-3">SUNRISE</h3>
+                    <p class="text-muted">Llevando la frescura a otro nivel. Expertos en bebidas frozen para todo tipo de celebración.</p>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-white mb-3">Enlaces Rápidos</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li><a href="#inicio" class="text-decoration-none text-muted hover-white">Inicio</a></li>
+                        <li><a href="#productos" class="text-decoration-none text-muted hover-white">Catálogo</a></li>
+                        <li><a href="#servicios" class="text-decoration-none text-muted hover-white">Servicios</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="text-white mb-3">Síguenos</h5>
+                    <div class="d-flex gap-3 social-icons">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                    <button class="btn btn-sm btn-outline-secondary mt-3" onclick="contactGeneral()">
+                        <i class="bi bi-whatsapp"></i> Contacto Directo
+                    </button>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top border-secondary">
+                <small class="text-muted">&copy; 2025 Sunrise Frozen Drinks. Todos los derechos reservados.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
